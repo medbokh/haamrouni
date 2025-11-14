@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - TooNice</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo-section">
+                    <a href="index.html" class="logo-link">
+                        <img src="toonice-logo.png" alt="TooNice Logo" class="logo">
+                        <span class="brand-name">TooNice</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="#" class="nav-link">Destinations</a>
+                    <a href="#" class="nav-link">Experiences</a>
+                    <a href="#" class="nav-link">About</a>
+                </nav>
+
+                <!-- Profile Menu -->
+                <div class="profile-menu">
+                    <button class="profile-btn" id="profileBtn">
+                        <img src="portrait-woman-smiling.jpg" alt="Profile" class="profile-avatar">
+                        <span>Sarah Anderson</span>
+                    </button>
+                    <div class="dropdown-menu" id="dropdownMenu">
+                        <a href="profile.html" class="dropdown-link">My Profile</a>
+                        <a href="#" class="dropdown-link">My Bookings</a>
+                        <a href="#" class="dropdown-link">Settings</a>
+                        <hr class="dropdown-divider">
+                        <a href="index.html" class="dropdown-link logout">Sign Out</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <nav class="nav-mobile" id="mobileNav">
+                <a href="index.html" class="nav-link-mobile">Home</a>
+                <a href="#" class="nav-link-mobile">Destinations</a>
+                <a href="#" class="nav-link-mobile">Experiences</a>
+                <a href="#" class="nav-link-mobile">About</a>
+                <a href="index.html" class="nav-link-mobile">Sign Out</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="profile-cover"></div>
+                <div class="profile-info">
+                    <img src="portrait-woman-smiling.jpg" alt="Profile Picture" class="profile-pic">
+                    <div class="profile-details">
+                        <h1>Sarah Anderson</h1>
+                        <p class="member-since">Member since January 2023</p>
+                        <div class="profile-stats">
+                            <div class="stat">
+                                <p class="stat-value">12</p>
+                                <p class="stat-label">Trips Completed</p>
+                            </div>
+                            <div class="stat">
+                                <p class="stat-value">28</p>
+                                <p class="stat-label">Countries Visited</p>
+                            </div>
+                            <div class="stat">
+                                <p class="stat-value">4.9★</p>
+                                <p class="stat-label">Average Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary edit-profile-btn">Edit Profile</button>
+                </div>
+            </div>
+
+            <!-- Profile Content -->
+            <div class="profile-content">
+                <!-- Left Column -->
+                <div class="profile-left">
+                    <!-- Personal Information -->
+                    <section class="profile-section">
+                        <h2>Personal Information</h2>
+                        <div class="info-group">
+                            <div class="info-item">
+                                <label>Full Name</label>
+                                <p>Sarah Anderson</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Email Address</label>
+                                <p>sarah.anderson@email.com</p>
+                            </div>
+                        </div>
+                        <div class="info-group">
+                            <div class="info-item">
+                                <label>Date of Birth</label>
+                                <p>March 15, 1990</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Phone Number</label>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Address Information -->
+                    <section class="profile-section">
+                        <h2>Address Information</h2>
+                        <div class="info-group">
+                            <div class="info-item full-width">
+                                <label>Street Address</label>
+                                <p>123 Main Street, Apartment 4B</p>
+                            </div>
+                        </div>
+                        <div class="info-group">
+                            <div class="info-item">
+                                <label>City</label>
+                                <p>New York</p>
+                            </div>
+                            <div class="info-item">
+                                <label>State/Province</label>
+                                <p>NY</p>
+                            </div>
+                        </div>
+                        <div class="info-group">
+                            <div class="info-item">
+                                <label>Postal Code</label>
+                                <p>10001</p>
+                            </div>
+                            <div class="info-item">
+                                <label>Country</label>
+                                <p>United States</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Preferences -->
+                    <section class="profile-section">
+                        <h2>Travel Preferences</h2>
+                        <div class="preferences-list">
+                            <div class="preference-item">
+                                <span class="preference-label">Preferred Language</span>
+                                <span class="preference-value">English</span>
+                            </div>
+                            <div class="preference-item">
+                                <span class="preference-label">Travel Style</span>
+                                <span class="preference-value">Adventure & Culture</span>
+                            </div>
+                            <div class="preference-item">
+                                <span class="preference-label">Budget Range</span>
+                                <span class="preference-value">$2,000 - $5,000 per trip</span>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Column -->
+                <div class="profile-right">
+                    <!-- Quick Actions -->
+                    <section class="profile-section">
+                        <h2>Quick Actions</h2>
+                        <div class="actions-grid">
+                            <a href="#" class="action-card">
+                                <div class="action-icon">✈️</div>
+                                <p>My Bookings</p>
+                            </a>
+                            <a href="#" class="action-card">
+                                <div class="action-icon">❤️</div>
+                                <p>Wishlist</p>
+                            </a>
+                            <a href="#" class="action-card">
+                                <div class="action-icon">⭐</div>
+                                <p>Reviews</p>
+                            </a>
+                            <a href="#" class="action-card">
+                                <div class="action-icon">🔐</div>
+                                <p>Security</p>
+                            </a>
+                        </div>
+                    </section>
+
+                    <!-- Recent Activity -->
+                    <section class="profile-section">
+                        <h2>Recent Activity</h2>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon">📍</div>
+                                <div class="activity-content">
+                                    <p class="activity-title">Booked Tunisia Adventure</p>
+                                    <p class="activity-date">2 days ago</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">⭐</div>
+                                <div class="activity-content">
+                                    <p class="activity-title">Left a 5-star review</p>
+                                    <p class="activity-date">1 week ago</p>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon">❤️</div>
+                                <div class="activity-content">
+                                    <p class="activity-title">Added to Wishlist</p>
+                                    <p class="activity-date">2 weeks ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Account Settings -->
+                    <section class="profile-section">
+                        <h2>Account Settings</h2>
+                        <div class="settings-list">
+                            <button class="settings-btn">Change Password</button>
+                            <button class="settings-btn">Two-Factor Authentication</button>
+                            <button class="settings-btn">Email Preferences</button>
+                            <button class="settings-btn logout-btn">Delete Account</button>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>TooNice</h3>
+                    <p>Your trusted companion for unforgettable travel experiences worldwide.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">Destinations</a></li>
+                        <li><a href="#">Experiences</a></li>
+                        <li><a href="#">Travel Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 TooNice. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="profile.js"></script>
+</body>
+</html>
